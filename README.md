@@ -1,0 +1,2 @@
+# Retail-Business-Performance-Profitability-Analysis
+The company maintained a profit margin above 10%, decreasing slightly in 2014. Furnishings, copiers, and labels were the most profitable sub-categories, while chairs, phones, and storage products were the least profitable. Phones, chairs, and binders generated the highest total profit, while machines, bookcases, and fasteners generated the least.
